@@ -20,7 +20,7 @@ Hi! I'm Akira (Sheng) Chang!👋 Lead AI Engineer based in Paris, where I work a
 - 🧪 Prototyping applied AI use cases that blend generative AI with intuitive UX
 - 🎨 End-to-end product development: Idea → full-stack → AI systems
 
-## 📟 Tech Stack
+## 📟 Tech Stack 
 
 | Domain            | Stack                                                                                   |
 | ----------------- | --------------------------------------------------------------------------------------- |
