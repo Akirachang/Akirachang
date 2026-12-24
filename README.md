@@ -11,7 +11,7 @@
 
 ## 👨🏻‍💻 About Me
 
-Hi! I'm Akira (Sheng) Chang!👋 Lead AI Engineer based in Paris, where I work across the full stack, from GPU inference pipelines, Applied AI Research to building AI driven products. 
+Hi! I'm Akira (Sheng) Chang!👋 Lead AI Engineer based in Paris, where I work across the full stack, from GPU inference pipelines, Applied AI Research to building AI driven products.
 
 **What I'm working on**
 
